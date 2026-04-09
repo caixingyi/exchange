@@ -1,0 +1,24 @@
+app:
+  name: CurrencyExchangeApp
+  port: 3000
+
+database:
+  host: localhost
+  port: 3306
+  user: exchangeapp
+  password: change_me
+  name: exchangeapp
+  maxidleconnections: 10
+  maxopenconnections: 100
+  connectionmaxlifetime: 30
+
+redis:
+  addr: localhost:6379
+  password: ""
+  db: 0
+
+auth:
+  jwtsecret: change-this-in-production
+
+cors:
+  alloworigins: http://localhost:5173
